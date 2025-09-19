@@ -1,0 +1,47 @@
+<!ELEMENT configuration (appenders,loggers)>
+<!ATTLIST configuration status NMTOKEN #REQUIRED>
+<!ELEMENT appenders (console,file+)>
+<!ELEMENT console (patternlayout)>
+<!ATTLIST console name NMTOKEN #REQUIRED>
+<!ATTLIST console target NMTOKEN #REQUIRED>
+<!ELEMENT patternlayout EMPTY>
+<!ATTLIST patternlayout pattern CDATA #REQUIRED>
+<!ELEMENT file (filters,patternlayout)>
+<!ATTLIST file name NMTOKEN #REQUIRED>
+<!ATTLIST file filename CDATA #REQUIRED>
+<!ATTLIST file append NMTOKEN #REQUIRED>
+<!ELEMENT filters (thresholdfilter)>
+<!ELEMENT thresholdfilter EMPTY>
+<!ATTLIST thresholdfilter level NMTOKEN #REQUIRED>
+<!ATTLIST thresholdfilter onMatch NMTOKEN #REQUIRED>
+<!ATTLIST thresholdfilter onMismatch NMTOKEN #REQUIRED>
+<!ELEMENT loggers (logger)>
+<!ELEMENT logger (appenderref+)>
+<!ATTLIST logger name NMTOKEN #REQUIRED>
+<!ATTLIST logger level NMTOKEN #REQUIRED>
+<!ATTLIST logger additivity NMTOKEN #REQUIRED>
+<!ELEMENT appenderref EMPTY>
+<!ATTLIST appenderref ref NMTOKEN #REQUIRED><!ELEMENT configuration (appenders,loggers)>
+<!ATTLIST configuration status NMTOKEN #REQUIRED>
+<!ELEMENT appenders (console,file+)>
+<!ELEMENT console (patternlayout)>
+<!ATTLIST console name NMTOKEN #REQUIRED>
+<!ATTLIST console target NMTOKEN #REQUIRED>
+<!ELEMENT patternlayout EMPTY>
+<!ATTLIST patternlayout pattern CDATA #REQUIRED>
+<!ELEMENT file (filters,patternlayout)>
+<!ATTLIST file name NMTOKEN #REQUIRED>
+<!ATTLIST file filename CDATA #REQUIRED>
+<!ATTLIST file append NMTOKEN #REQUIRED>
+<!ELEMENT filters (thresholdfilter)>
+<!ELEMENT thresholdfilter EMPTY>
+<!ATTLIST thresholdfilter level NMTOKEN #REQUIRED>
+<!ATTLIST thresholdfilter onMatch NMTOKEN #REQUIRED>
+<!ATTLIST thresholdfilter onMismatch NMTOKEN #REQUIRED>
+<!ELEMENT loggers (logger)>
+<!ELEMENT logger (appenderref+)>
+<!ATTLIST logger name NMTOKEN #REQUIRED>
+<!ATTLIST logger level NMTOKEN #REQUIRED>
+<!ATTLIST logger additivity NMTOKEN #REQUIRED>
+<!ELEMENT appenderref EMPTY>
+<!ATTLIST appenderref ref NMTOKEN #REQUIRED>
